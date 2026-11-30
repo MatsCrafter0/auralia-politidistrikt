@@ -86,7 +86,7 @@ document.addEventListener('keydown',e=>{const tr=e.target.closest('#staff-table 
 // Small section captions from the original sheet's heading rows; never alter Ledelsen.
 function staffSectionCaption(sheet,row,index,rows){
  if(sheet==='Ledelsen'||['Ansatt Data','Sidekompetanse','Oppsagte betjenter'].includes(sheet))return '';
- if(row._sectionTitle)return row._sectionTitle;
+ if(row._sectionTitle)return row._sectionTitle.replace(/Kriminalomsorgen/gi,'Hundepatruljen');
  if(sheet==='Opplæringsavdeling'&&index===0)return 'Opplæringsavdelingen';
  return '';
 }
